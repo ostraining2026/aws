@@ -9,7 +9,7 @@ const awsConfig = {
     }
   },
   API: {
-    baseUrl: 'YOUR_API_GATEWAY_URL' // e.g., https://xxxxxxxxxx.execute-api.ap-south-1.amazonaws.com
+    baseUrl: 'https://64v6xjh3r6.execute-api.ap-south-1.amazonaws.com' // e.g., https://xxxxxxxxxx.execute-api.ap-south-1.amazonaws.com
   }
 };
 
